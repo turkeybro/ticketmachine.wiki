@@ -39,44 +39,137 @@ As estações de trem freqüentemente fornecem máquinas de vender bilhetes que 
 <tr><td>Pontos de Inclusão</td>	<td>N/D</td></tr>
 <tr><td>Pontos de Extensão</td>	<td>N/D</td></tr>
 </table>
-
-<b>Fluxo Principal</b>
 <table>
 <tr>
 <td></td>
 <td></td>
 </tr>
-<tr></tr>
+<tr>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+</tr>
 </table>
 
-Ações do Ator	Ações do Sistema
-1. O Cliente insere uma nota de papel-moeda.	
-	2. O Sistema mostra uma mensagem informando para o Cliente aguardar alguns instantes.
-	3. O Sistema valida a nota de papel-moeda inserida.
-	4. O Sistema adiciona o valor ao saldo disponível.
-	5. O Sistema informa que a nota de papel-moeda foi aceita.
-	6. O sistema informa o saldo atual. Caso de Uso é encerrado.
+<table>
+<tr>
+<td><b>Fluxo Principal</b></td>
+</tr>
+<tr>
+<td>Ações Do Ator</td>
+<td>Ações Do Sistema</td>
+</tr>
+<tr>
+<td>1. O Cliente insere uma nota de papel-moeda.</td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td>2. O Sistema mostra uma mensagem informando para o Cliente aguardar alguns instantes.</td>
+</tr>
+<tr>
+<td></td>
+<td>3. O Sistema valida a nota de papel-moeda inserida.</td>
+</tr>
+<tr>
+<td></td>
+<td>4. O Sistema adiciona o valor ao saldo disponível.</td>
+</tr>
+<tr>
+<td></td>
+<td>5. O Sistema informa que a nota de papel-moeda foi aceita.</td>
+</tr>
+<tr>
+<td></td>
+<td>6. O sistema informa o saldo atual. Caso de Uso é encerrado.</td>
+</tr>
+</table>
 
-Fluxo de Exceção 1: 3a. O Sistema não valida a nota de papel-moeda.
-Ações do Ator	Ações do Sistema
-	1. O Sistema devolve a nota de papel-moeda.
-	2. Enquanto o Cliente não retirar a nota de papel-moeda, o Sistema informa que a nota de papel-moeda é inválida.
-3. O Cliente retira a nota de papel-moeda.	
-	4. Volta ao passo 6 do Fluxo Principal.
-
+<table>
+<tr>
+<td><b>Fluxo de Exceção 1: 3a. O Sistema não valida a nota de papel-moeda.</b></td>
+</tr>
+<tr>
+<td>Ações do Ator</td>
+<td>Ações do Sistema</td>
+</tr>
+<tr>
+<td></td>
+<td>1. O Sistema devolve a nota de papel-moeda.</td>
+</tr>
+<tr>
+<td></td>
+<td>2. Enquanto o Cliente não retirar a nota de papel-moeda, o Sistema informa que a nota de papel-moeda é inválida.</td>
+</tr>
+<tr>
+<td>3. O Cliente retira a nota de papel-moeda.</td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td>4. Volta ao passo 6 do Fluxo Principal.</td>
+</tr>
+</table>
 
 ####1.3.2	CSU02 – Solicitar bilhete
 
-Identificador	CSU02
-Nome	Solicitar bilhete
-Atores	Cliente
-Sumário	Um único bilhete de transporte é impresso.
-Complexidade	Fácil
-Regras de Negócio	N/D
-Pré-condições	N/D
-Pós-condição	Um bilhete é impresso e seu valor é debitado do saldo disponível.
-Pontos de Inclusão	N/D
-Pontos de Extensão	N/D
+<table>
+<tr>
+<td>Identificador</td>
+<td>CSU02</td>
+</tr>
+<tr>
+<td>Nome</td>
+<td>Solicitar Bilhete</td>
+</tr>
+<tr>
+<td>Atores</td>
+<td>Cliente</td>
+</tr>
+<tr>
+<td>Sumário</td>
+<td>Um único bilhete de transporte é impresso.</td>
+</tr>
+<tr>
+<td>Complexidade</td>
+<td>Fácil</td>
+</tr>
+<tr>
+<td>Regras de Negócio</td>
+<td>N/D</td>
+</tr>
+<tr>
+<td>Pré-Condições</td>
+<td>N/D</td>
+</tr>
+<tr>
+<td>Pós-Condições</td>
+<td>Um bilhete é impresso e seu valor é debitado do saldo disponível.</td>
+</tr>
+<tr>
+<td>Pontos de Inclusão</td>
+<td>N/D</td>
+</tr>
+<tr>
+<td>Pontos de Extensão</td>
+<td>N/D</td>
+</tr>
+</table>
 
 Fluxo Principal
 Ações do Ator	Ações do Sistema
