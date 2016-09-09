@@ -9,8 +9,8 @@ As estações de trem freqüentemente fornecem máquinas de vender bilhetes que 
 
 <table>
 <tr>
-<th>Ator</th>
-<th>Descrição</th>
+<th><b>Ator</b></th>
+<th><b>Descrição</b></th>
 </tr>
 <tr>
 <td>Cliente</td>	
@@ -28,16 +28,16 @@ As estações de trem freqüentemente fornecem máquinas de vender bilhetes que 
 ####1.3.1.	CSU01 – Inserir dinheiro
 
 <table>
-<tr><td>Identificador</td>	<td>CSU01</td></tr>
-<tr><td>Nome</td>	<td>Inserir dinheiro</td></tr>
-<tr><td>Atores</td>	<td>Cliente</td></tr>
-<tr><td>Sumário</td>	<td>Uma quantia de dinheiro é inserida na máquina. É importante ressaltar que essa quantia sempre é representada por uma única nota de papel-moeda.</td></tr>
-<tr><td>Complexidade</td>	<td>Médio</td></tr>
-<tr><td>Regras de Negócio</td>	<td>N/D</td></tr>
-<tr><td>Pré-condições</td>	<td>N/D</td></tr>
-<tr><td>Pós-condição</td>	<td>O valor inserido é adicionado ao saldo total disponível.</td></tr>
-<tr><td>Pontos de Inclusão</td>	<td>N/D</td></tr>
-<tr><td>Pontos de Extensão</td>	<td>N/D</td></tr>
+<tr><td><b>Identificador</b></td>	<td>CSU01</td></tr>
+<tr><td><b>Nome</b></td>	<td>Inserir dinheiro</td></tr>
+<tr><td><b>Atores</b></td>	<td>Cliente</td></tr>
+<tr><td><b>Sumário</b></td>	<td>Uma quantia de dinheiro é inserida na máquina. É importante ressaltar que essa quantia sempre é representada por uma única nota de papel-moeda.</td></tr>
+<tr><td><b>Complexidade</b></td>	<td>Médio</td></tr>
+<tr><td><b>Regras de Negócio</b></td>	<td>N/D</td></tr>
+<tr><td><b>Pré-condições</b></td>	<td>N/D</td></tr>
+<tr><td><b>Pós-condição</b></td>	<td>O valor inserido é adicionado ao saldo total disponível.</td></tr>
+<tr><td><b>Pontos de Inclusão</b></td>	<td>N/D</td></tr>
+<tr><td><b>Pontos de Extensão</b></td>	<td>N/D</td></tr>
 </table>
 
 <table>
@@ -45,8 +45,8 @@ As estações de trem freqüentemente fornecem máquinas de vender bilhetes que 
 <b>Fluxo Principal</b>
 </tr>
 <tr>
-<td>Ações Do Ator</td>
-<td>Ações Do Sistema</td>
+<td><b>Ações Do Ator</b></td>
+<td><b>Ações Do Sistema</b></td>
 </tr>
 <tr>
 <td>1. O Cliente insere uma nota de papel-moeda.</td>
@@ -79,8 +79,8 @@ As estações de trem freqüentemente fornecem máquinas de vender bilhetes que 
 <td><b>Fluxo de Exceção 1: 3a. O Sistema não valida a nota de papel-moeda.</b></td>
 </tr>
 <tr>
-<td>Ações do Ator</td>
-<td>Ações do Sistema</td>
+<td><b>Ações do Ator</b></td>
+<td><b>Ações do Sistema</b></td>
 </tr>
 <tr>
 <td></td>
@@ -104,43 +104,43 @@ As estações de trem freqüentemente fornecem máquinas de vender bilhetes que 
 
 <table>
 <tr>
-<td>Identificador</td>
+<td><b>Identificador</b></td>
 <td>CSU02</td>
 </tr>
 <tr>
-<td>Nome</td>
+<td><b>Nome</b></td>
 <td>Solicitar Bilhete</td>
 </tr>
 <tr>
-<td>Atores</td>
+<td><b>Atores</b></td>
 <td>Cliente</td>
 </tr>
 <tr>
-<td>Sumário</td>
+<td><b>Sumário</b></td>
 <td>Um único bilhete de transporte é impresso.</td>
 </tr>
 <tr>
-<td>Complexidade</td>
+<td><b>Complexidade</b></td>
 <td>Fácil</td>
 </tr>
 <tr>
-<td>Regras de Negócio</td>
+<td><b>Regras de Negócio</b></td>
 <td>N/D</td>
 </tr>
 <tr>
-<td>Pré-Condições</td>
+<td><b>Pré-Condições</b></td>
 <td>N/D</td>
 </tr>
 <tr>
-<td>Pós-Condições</td>
+<td><b>Pós-Condições</b></td>
 <td>Um bilhete é impresso e seu valor é debitado do saldo disponível.</td>
 </tr>
 <tr>
-<td>Pontos de Inclusão</td>
+<td><b>Pontos de Inclusão</b></td>
 <td>N/D</td>
 </tr>
 <tr>
-<td>Pontos de Extensão</td>
+<td><b>Pontos de Extensão</b></td>
 <td>N/D</td>
 </tr>
 </table>
@@ -150,8 +150,8 @@ As estações de trem freqüentemente fornecem máquinas de vender bilhetes que 
 <td><b>Fluxo Principal</b></td>
 </tr>
 <tr>
-<td>Ações do Ator</td>
-<td>Ações do Sistema</td>
+<td><b>Ações do Ator</b></td>
+<td><b>Ações do Sistema</b></td>
 </tr>
 <tr>
 <td>1. O Cliente solicita impressão do bilhete de transporte.</td>
@@ -172,8 +172,8 @@ As estações de trem freqüentemente fornecem máquinas de vender bilhetes que 
 <td><b>Fluxo de Exceção 1: 2a. O saldo é insuficiente para emissão do bilhete.</b></td>
 </tr>
 <tr>
-<td>Ações do Ator</td>
-<td>Ações do Sistema</td>
+<td><b>Ações do Ator</b></td>
+<td><b>Ações do Sistema</b></td>
 </tr>
 <tr>
 <td></td>
@@ -189,43 +189,43 @@ As estações de trem freqüentemente fornecem máquinas de vender bilhetes que 
 
 <table>
 <tr>
-<td>Identificador</td>
+<td><b>Identificador</b></td>
 <td>CSU03</td>
 </tr>
 <tr>
-<td>Nome</td>
+<td><b>Nome</b></td>
 <td>Solicitar Troco</td>
 </tr>
 <tr>
-<td>Atores</td>
+<td><b>Atores</b></td>
 <td>Cliente</td>
 </tr>
 <tr>
-<td>Sumário</td>
+<td><b>Sumário</b></td>
 <td>O troco é devolvido. Vale ressaltar que o troco também é em nota de papel-moeda</td>
 </tr>
 <tr>
-<td>Complexidade</td>
+<td><b>Complexidade</b></td>
 <td>Fácil</td>
 </tr>
 <tr>
-<td>Regras de Negócio</td>
+<td><b>Regras de Negócio</b></td>
 <td>N/D</td>
 </tr>
 <tr>
-<td>Pré-Condições</td>
+<td><b>Pré-Condições</b></td>
 <td>N/D</td>
 </tr>
 <tr>
-<td>Pós-Condição</td>
+<td><b>Pós-Condição</b></td>
 <td>N/D</td>
 </tr>
 <tr>
-<td>Pontos de Inclusão</td>
+<td><b>Pontos de Inclusão</b></td>
 <td>N/D</td>
 </tr>
 <tr>
-<td>Pontos de Extensão</td>
+<td><b>Pontos de Extensão</b></td>
 <td>N/D</td>
 </tr>
 </table>
@@ -235,8 +235,8 @@ As estações de trem freqüentemente fornecem máquinas de vender bilhetes que 
 <td><b>Fluxo Principal</b></td>
 </tr>
 <tr>
-<td>Ações do Ator</td>
-<td>Ações do Sistema</td>
+<td><b>Ações do Ator</b></td>
+<td><b>Ações do Sistema</b></td>
 </tr>
 <tr>
 <td>1. O Cliente solicita devolução do saldo restante como troco.</td>
@@ -292,11 +292,12 @@ As estações de trem freqüentemente fornecem máquinas de vender bilhetes que 
 
 Crie um relatório com o resultado da inspeção deste documento. Liste os defeitos e apresente onde foram encontrados. Classifique os defeitos por categoria (veja tabela abaixo) e quanto à severidade (baixa/média/alta).
 
-Tabela 1. Defeitos de requisitos [Shull 1998].
+
 <table>
+<tr><b>Tabela 1. Defeitos de requisitos [Shull 1998].</b></tr>
 <tr>
-<td>Tipos de Defeito</td>
-<td>Descrição</td>
+<td><b>Tipos de Defeito</b></td>
+<td><b>Descrição</b></td>
 </tr>
 <tr>
 <td>Omissão</td>
@@ -322,11 +323,11 @@ Tabela 1. Defeitos de requisitos [Shull 1998].
 
 <table>
 <tr>
-<td>Tabela 2. Defeitos de código [Jones 2009].</td>
+<b>Tabela 2. Defeitos de código [Jones 2009].</b>
 </tr>
 <tr>
-<td>Tipos de Defeito</td>
-<td>Descrição</td>
+<td><b>Tipos de Defeito</b></td>
+<td><b>Descrição</b></td>
 </tr>
 <tr>
 <td>Comissão</td>
@@ -360,8 +361,8 @@ Tabela 1. Defeitos de requisitos [Shull 1998].
 
 ## 4.	Referências
 
-Pötter, H.; Schots, M. , 2011. InspectorX: Um Jogo para o Aprendizado em Inspeção de Software. Anais do FEES11 - Fórum de Educação em Engenharia de Software, São Paulo-SP, Brasil.
-Jones, C., 2009. Software Engineering Best Practices, McGraw-Hill Inc., New York, USA.
-Shull, F., 1998. Developing Techniques for Using Software Documents: A Series of Empirical Studies, Ph.D. Thesis, University of Maryland, College Park.
+_Pötter, H.; Schots, M. , 2011. InspectorX: Um Jogo para o Aprendizado em Inspeção de Software. Anais do FEES11 - Fórum de Educação em Engenharia de Software, São Paulo-SP, Brasil._
+_Jones, C., 2009. Software Engineering Best Practices, McGraw-Hill Inc., New York, USA._
+_Shull, F., 1998. Developing Techniques for Using Software Documents: A Series of Empirical Studies, Ph.D. Thesis, University of Maryland, College Park._
 
 
