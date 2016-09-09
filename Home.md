@@ -39,32 +39,6 @@ As estações de trem freqüentemente fornecem máquinas de vender bilhetes que 
 <tr><td>Pontos de Inclusão</td>	<td>N/D</td></tr>
 <tr><td>Pontos de Extensão</td>	<td>N/D</td></tr>
 </table>
-<table>
-<tr>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td></td>
-<td></td>
-</tr>
-</table>
 
 <table>
 <tr>
@@ -215,73 +189,72 @@ As estações de trem freqüentemente fornecem máquinas de vender bilhetes que 
 
 <table>
 <tr>
-<td></td>
-<td></td>
+<td>Identificador</td>
+<td>CSU03</td>
 </tr>
 <tr>
-<td></td>
-<td></td>
+<td>Nome</td>
+<td>Solicitar Troco</td>
 </tr>
 <tr>
-<td></td>
-<td></td>
+<td>Atores</td>
+<td>Cliente</td>
 </tr>
 <tr>
-<td></td>
-<td></td>
+<td>Sumário</td>
+<td>O troco é devolvido. Vale ressaltar que o troco também é em nota de papel-moeda</td>
 </tr>
 <tr>
-<td></td>
-<td></td>
+<td>Complexidade</td>
+<td>Fácil</td>
 </tr>
 <tr>
-<td></td>
-<td></td>
+<td>Regras de Negócio</td>
+<td>N/D</td>
+</tr>
+<tr>
+<td>Pré-Condições</td>
+<td>N/D</td>
+</tr>
+<tr>
+<td>Pós-Condição</td>
+<td>N/D</td>
+</tr>
+<tr>
+<td>Pontos de Inclusão</td>
+<td>N/D</td>
+</tr>
+<tr>
+<td>Pontos de Extensão</td>
+<td>N/D</td>
 </tr>
 </table>
-Identificador	CSU03
-Nome	Solicitar troco
-Atores	Cliente
-Sumário	O troco é devolvido. Vale ressaltar que o troco também é em nota de papel-moeda.
-Complexidade	Fácil
-Regras de Negócio	N/D
-Pré-condições	N/D
-Pós-condição	O valor em nota de papel-moeda é devolvido e o saldo disponível é zerado.
-Pontos de Inclusão	N/D
-Pontos de Extensão	N/D
 
 <table>
 <tr>
-<td></td>
+<td><b>Fluxo Principal</b></td>
+</tr>
+<tr>
+<td>Ações do Ator</td>
+<td>Ações do Sistema</td>
+</tr>
+<tr>
+<td>1. O Cliente solicita devolução do saldo restante como troco.</td>
 <td></td>
 </tr>
 <tr>
 <td></td>
-<td></td>
+<td>2. O Sistema verifica o saldo e devolve a quantidade do saldo em notas de papel-moeda.</td>
 </tr>
 <tr>
 <td></td>
-<td></td>
+<td>3. O Sistema zera o valor do saldo.</td>
 </tr>
 <tr>
 <td></td>
-<td></td>
-</tr>
-<tr>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td></td>
-<td></td>
+<td>4. O sistema informa o saldo atual. Caso de Uso é encerrado.</td>
 </tr>
 </table>
-Fluxo Principal
-Ações do Ator	Ações do Sistema
-1. O Cliente solicita devolução do saldo restante como troco.	
-	2. O Sistema verifica o saldo e devolve a quantidade do saldo em notas de papel-moeda.
-	3. O Sistema zera o valor do saldo.
-	3. O sistema informa o saldo atual. Caso de Uso é encerrado.
 
 ###1.4.	Protótipos
 
@@ -319,76 +292,71 @@ Ações do Ator	Ações do Sistema
 
 Crie um relatório com o resultado da inspeção deste documento. Liste os defeitos e apresente onde foram encontrados. Classifique os defeitos por categoria (veja tabela abaixo) e quanto à severidade (baixa/média/alta).
 
-<table>
-<tr>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td></td>
-<td></td>
-</tr>
-</table>
 Tabela 1. Defeitos de requisitos [Shull 1998].
-Tipos de Defeito 	Descrição 
-Omissão 	Deve-se à omissão ou negligência de alguma informação necessária ao desenvolvimento do software. 
-Ambiguidade 	Ocorre quando uma determinada informação não é bem definida, permitindo assim uma interpretação subjetiva, que pode levar a múltiplas interpretações. 
-Fato incorreto 	Informações dos artefatos do sistema que são contraditórias com o conhecimento que se tem do domínio da aplicação. 
-Inconsistência 	Ocorre quando duas ou mais informações são contraditórias entre si. 
-Informação estranha 	Informação desnecessária incluída nos requisitos do software que esta sendo desenvolvido 
+<table>
+<tr>
+<td>Tipos de Defeito</td>
+<td>Descrição</td>
+</tr>
+<tr>
+<td>Omissão</td>
+<td>Deve-se à omissão ou negligência de alguma informação necessária ao desenvolvimento do software.</td>
+</tr>
+<tr>
+<td>Ambiguidade</td>
+<td>Ocorre quando uma determinada informação não é bem definida, permitindo assim uma interpretação subjetiva, que pode levar a múltiplas interpretações.</td>
+</tr>
+<tr>
+<td>Fato Incorreto</td>
+<td>Informações dos artefatos do sistema que são contraditórias com o conhecimento que se tem do domínio da aplicação. </td>
+</tr>
+<tr>
+<td>Inconsistência</td>
+<td>Ocorre quando duas ou mais informações são contraditórias entre si.</td>
+</tr>
+<tr>
+<td>Informação Estranha</td>
+<td>Informação desnecessária incluída nos requisitos do software que esta sendo desenvolvido</td>
+</tr>
+</table>
 
 <table>
 <tr>
-<td></td>
-<td></td>
+<td>Tabela 2. Defeitos de código [Jones 2009].</td>
 </tr>
 <tr>
-<td></td>
-<td></td>
+<td>Tipos de Defeito</td>
+<td>Descrição</td>
 </tr>
 <tr>
-<td></td>
-<td></td>
+<td>Comissão</td>
+<td>Ocorre quando existe algum segmento de código que foi implementado incorretamente, i.e., cuja implementação é diferente do que foi especificado. </td>
 </tr>
 <tr>
-<td></td>
-<td></td>
+<td>Inicialização</td>
+<td>Ocorre quando se tenta acessar uma variável que não foi inicializada. </td>
 </tr>
 <tr>
-<td></td>
-<td></td>
+<td>Computação</td>
+<td>Similar ao defeito de comissão; ocorre quando um valor é definido erroneamente para uma variável.</td>
 </tr>
 <tr>
-<td></td>
-<td></td>
+<td>Desempenho</td>
+<td>Algumas rotinas executam comandos ou laços (loops) desnecessários.</td>
+</tr>
+<tr>
+<td>Controle</td>
+<td>Ocorre quando um comando de desvio condicional é usado de forma incorreta.</td>
+</tr>
+<tr>
+<td>Excesso</td>
+<td>Existem trechos de código irrelevantes e desnecessários.</td>
+</tr>
+<tr>
+<td>Dados</td>
+<td>Ocorre quando uma estrutura de dados é manipulada de forma incorreta (por exemplo, quando se tenta acessar um índice inexistente de um vetor/matriz).</td>
 </tr>
 </table>
-Tabela 2. Defeitos de código [Jones 2009].
-Tipos de Defeito 	Descrição 
-Comissão 	Ocorre quando existe algum segmento de código que foi implementado incorretamente, i.e., cuja implementação é diferente do que foi especificado. 
-Inicialização 	Ocorre quando se tenta acessar uma variável que não foi inicializada. 
-Computação 	Similar ao defeito de comissão; ocorre quando um valor é definido erroneamente para uma variável. 
-Desempenho 	Algumas rotinas executam comandos ou laços (loops) desnecessários. 
-Controle 	Ocorre quando um comando de desvio condicional é usado de forma incorreta. 
-Excesso 	Existem trechos de código irrelevantes e desnecessários. 
-Dados 	Ocorre quando uma estrutura de dados é manipulada de forma incorreta (por exemplo, quando se tenta acessar um índice inexistente de um vetor/matriz). 
-
 
 ## 4.	Referências
 
