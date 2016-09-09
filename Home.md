@@ -42,7 +42,7 @@ As estações de trem freqüentemente fornecem máquinas de vender bilhetes que 
 
 <table>
 <tr>
-<td><b>Fluxo Principal</b></td>
+<b>Fluxo Principal</b>
 </tr>
 <tr>
 <td>Ações Do Ator</td>
