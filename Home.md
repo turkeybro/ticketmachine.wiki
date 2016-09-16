@@ -20,8 +20,7 @@ As estações de trem freqüentemente fornecem máquinas de vender bilhetes que 
 
 ###1.2.	Diagrama dos Casos de Uso
 
- 
-
+![Diagrama Casos de Uso](https://github.com/turkeybro/ticketmachine/blob/master/Imagens/imagem01.png?raw=true)
 
 ###1.3.	Especificação dos Casos de Uso
 
@@ -260,30 +259,29 @@ As estações de trem freqüentemente fornecem máquinas de vender bilhetes que 
 
 ####1.4.1.	Tela principal
 
+![Tela Principal](https://github.com/turkeybro/ticketmachine/blob/master/Imagens/imagem02.png?raw=true)
  
-
-
 ##2.	Projeto Orientado a Objetos
 
 ###2.1.	Diagrama de Classes Principal
 
- 
-
+![Classe Principal](https://github.com/turkeybro/ticketmachine/blob/master/Imagens/imagem03.png?raw=true)
 
 ###2.2.	Diagrama de Classes de interação
 
+![Classe de Interação](https://github.com/turkeybro/ticketmachine/blob/master/Imagens/imagem04.png?raw=true)
  
 ###2.3.	Diagrama de Seqüência – Inserir dinheiro
 
- 
+![Inserir Dinheiro](https://github.com/turkeybro/ticketmachine/blob/master/Imagens/imagem05.png?raw=true)
 
 ###2.4.	Diagrama de Seqüência – Solicitar bilhete
 
- 
+![Solicitar Bilhete](https://github.com/turkeybro/ticketmachine/blob/master/Imagens/imagem06.png?raw=true)
 
 ###2.5.	Diagrama de Seqüência – Solicitar troco
 
- 
+![Solicitar Troco](https://github.com/turkeybro/ticketmachine/blob/master/Imagens/imagem07.png?raw=true)
 
 É importante salientar que estes diagramas representam apenas o fluxo principal dos casos de uso.
 
